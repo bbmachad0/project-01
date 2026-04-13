@@ -23,7 +23,7 @@ dependencies = [
     "data-platform-foundation @ git+https://github.com/ORG/org-data-platform-foundation.git@v1.0.0",
     "pyspark>=3.5,<3.6",
     "boto3>=1.35",
-    "python-dotenv>=1.0",
+    "python-dotenv>=1.2.2",
 ]
 
 [project.optional-dependencies]
